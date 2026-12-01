@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Nneka Chukwuemeka, a **software developer** with a background in **frontend development**, who is from **Nigeria** but currently lives in **Germany** and also  currently expanding my skills into **Linux, containers, and cloud-native technologies**.
+My name is Nneka Chukwuemeka, a **software developer** with a background in **frontend development**, who is from **Nigeria** but currently lives in **Germany** and also  currently expanding my skills into **Active Directory, Microsoft Entra ID, Linux, containers, and cloud-native technologies**.
 
 I enjoy building software that solves practical problems and turning complex processes into interfaces that are easier for people to understand and use.
 
@@ -23,6 +23,7 @@ I'm currently expanding beyond frontend development and building a stronger unde
 
 My current focus includes:
 
+- Window Server, Active Directory, Microsoft Entra ID, Microsoft 365, Microsoft Intunes
 - Linux & System Administration
 - Docker & Containerization
 - Kubernetes
@@ -47,11 +48,10 @@ I don't expect to know everything before contributing. I'm interested in learnin
 I'm looking for opportunities where I can:
 
 - Contribute to open-source projects
-- Get my first job in Germny
 - Work with experienced developers and maintainers
 - Improve my software engineering practices
 - Combine frontend development with infrastructure and cloud-native technologies
-- Learn Linux, containers, and Kubernetes through practical projects
+- Learn Windows, Linux, containers, and Kubernetes through practical projects
 - Build software that solves real problems
 
 My long-term goal is to become a well-rounded engineer who understands both **the applications people use and the systems that run them**.
